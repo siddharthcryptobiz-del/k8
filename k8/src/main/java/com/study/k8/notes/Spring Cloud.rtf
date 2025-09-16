@@ -1,0 +1,1069 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2639
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;\f1\froman\fcharset0 Times-Bold;\f2\fmodern\fcharset0 Courier-Bold;
+\f3\fmodern\fcharset0 Courier;\f4\fnil\fcharset0 HelveticaNeue;\f5\fnil\fcharset0 AppleColorEmoji;
+\f6\fnil\fcharset0 LucidaGrande;\f7\froman\fcharset0 Times-Italic;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red0\green0\blue0;\red179\green179\blue179;
+\red109\green109\blue109;\red0\green0\blue233;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;\cssrgb\c0\c0\c0\c84706;\cssrgb\c75294\c75294\c75294;
+\cssrgb\c50196\c50196\c50196;\cssrgb\c0\c0\c93333;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid1\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid101\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{circle\}}{\leveltext\leveltemplateid202\'01\uc0\u9702 ;}{\levelnumbers;}\fi-360\li1440\lin1440 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid4}
+{\list\listtemplateid5\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid401\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid5}
+{\list\listtemplateid6\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid501\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid6}
+{\list\listtemplateid7\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid601\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid7}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}{\listoverride\listid6\listoverridecount0\ls6}{\listoverride\listid7\listoverridecount0\ls7}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Spring Cloud is a set of tools for building distributed systems using microservices architecture on top of Spring Boot. It provides features like service discovery, configuration management, circuit breakers, API gateways, and more.\
+Here\'92s a 
+\f1\b \strokec2 simple example
+\f0\b0 \strokec2  of a Spring Cloud microservices setup with the following components:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls1\ilvl0
+\f1\b \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Eureka Server
+\f0\b0  \'96 for service discovery\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Config Server
+\f0\b0  \'96 for centralized configuration\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 A simple Microservice
+\f0\b0  \'96 registers with Eureka and gets config from Config Server\
+\ls1\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 API Gateway
+\f0\b0  \'96 routes requests to the microservice\
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f1\b\fs28 \cf0 1. Eureka Server (Service Discovery)\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\fs26 \cf0 \strokec2 pom.xml
+\f1\fs24  dependencies:
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 xml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+<dependency>\
+    <groupId>org.springframework.cloud</groupId>\
+    <artifactId>spring-cloud-starter-netflix-eureka-server</artifactId>\
+</dependency>\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 application.yml
+\f1\fs24 :
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+server:\
+  port: 8761\
+\
+eureka:\
+  client:\
+    register-with-eureka: false\
+    fetch-registry: false\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f1\b\fs24 \cf0 Main class:
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 java\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+@SpringBootApplication\
+@EnableEurekaServer\
+public class EurekaServerApplication \{\
+    public static void main(String[] args) \{\
+        SpringApplication.run(EurekaServerApplication.class, args);\
+    \}\
+\}\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f1\b\fs28 \cf0 2. Spring Cloud Config Server\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\fs26 \cf0 \strokec2 pom.xml
+\f1\fs24 :
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 xml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+<dependency>\
+    <groupId>org.springframework.cloud</groupId>\
+    <artifactId>spring-cloud-config-server</artifactId>\
+</dependency>\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 application.yml
+\f1\fs24 :
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+server:\
+  port: 8888\
+\
+spring:\
+  cloud:\
+    config:\
+      server:\
+        git:\
+          uri: https://github.com/your-repo/config-repo\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f1\b\fs24 \cf0 Main class:
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 java\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+@SpringBootApplication\
+@EnableConfigServer\
+public class ConfigServerApplication \{\
+    public static void main(String[] args) \{\
+        SpringApplication.run(ConfigServerApplication.class, args);\
+    \}\
+\}\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f1\b\fs28 \cf0 3. A Simple Microservice (e.g., 
+\f2\fs30\fsmilli15210 \strokec2 ProductService
+\f1\fs28 \strokec2 )\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\fs26 \cf0 \strokec2 pom.xml
+\f1\fs24 :
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 xml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+<dependencies>\
+    <dependency>\
+        <groupId>org.springframework.cloud</groupId>\
+        <artifactId>spring-cloud-starter-eureka</artifactId>\
+    </dependency>\
+    <dependency>\
+        <groupId>org.springframework.cloud</groupId>\
+        <artifactId>spring-cloud-starter-config</artifactId>\
+    </dependency>\
+</dependencies>\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 bootstrap.yml
+\f1\fs24 :
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+spring:\
+  application:\
+    name: product-service\
+  cloud:\
+    config:\
+      uri: http://localhost:8888\
+\
+eureka:\
+  client:\
+    service-url:\
+      defaultZone: http://localhost:8761/eureka\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f1\b\fs24 \cf0 Main class:
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 java\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+@SpringBootApplication\
+@EnableDiscoveryClient\
+public class ProductServiceApplication \{\
+    public static void main(String[] args) \{\
+        SpringApplication.run(ProductServiceApplication.class, args);\
+    \}\
+\}\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f1\b\fs28 \cf0 4. API Gateway (using Spring Cloud Gateway)\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\fs26 \cf0 \strokec2 pom.xml
+\f1\fs24 :
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 xml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+<dependency>\
+    <groupId>org.springframework.cloud</groupId>\
+    <artifactId>spring-cloud-starter-gateway</artifactId>\
+</dependency>\
+<dependency>\
+    <groupId>org.springframework.cloud</groupId>\
+    <artifactId>spring-cloud-starter-eureka</artifactId>\
+</dependency>\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 application.yml
+\f1\fs24 :
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+server:\
+  port: 8080\
+\
+spring:\
+  application:\
+    name: api-gateway\
+\
+  cloud:\
+    gateway:\
+      routes:\
+        - id: product-service\
+          uri: lb://product-service\
+          predicates:\
+            - Path=/products/**\
+\
+eureka:\
+  client:\
+    service-url:\
+      defaultZone: http://localhost:8761/eureka\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f1\b\fs24 \cf0 Main class:
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 java\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+@SpringBootApplication\
+@EnableDiscoveryClient\
+public class ApiGatewayApplication \{\
+    public static void main(String[] args) \{\
+        SpringApplication.run(ApiGatewayApplication.class, args);\
+    \}\
+\}\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Would you like me to give you the full project structure for each part? Or maybe a Docker-based setup for running everything together?\
+\pard\pardeftab720\qc\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 4o\cb1 \
+\
+\pard\pardeftab720\sa332\partightenfactor0
+
+\f1\b\fs20 \cf0 \strokec2 You said:\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b0\fs24 \cf0 yes\
+\
+\pard\pardeftab720\sa419\partightenfactor0
+
+\f1\b\fs18 \cf0 ChatGPT said:\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b0\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 Updated saved memory
+\f0\fs24 \cf0 \cb1 \strokec2 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Great! Let's build a 
+\f1\b \strokec2 Docker-based Spring Cloud microservices setup
+\f0\b0 \strokec2  step-by-step. This will include:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls2\ilvl0
+\f1\b \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Eureka Server
+\f0\b0 \
+\ls2\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Config Server
+\f0\b0 \
+\ls2\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Product Service (Microservice)
+\f0\b0 \
+\ls2\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 API Gateway
+\f0\b0 \
+\ls2\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	5	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Docker Compose to orchestrate everything
+\f0\b0 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f5\fs36 \cf0 \uc0\u55357 \u56615 
+\f1\b  1. Eureka Server\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 \strokec2 Directory:
+\f0\b0 \strokec2  
+\f3\fs26 eureka-server/
+\f0\fs24 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b\fs26 \cf0 \strokec2 Dockerfile
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 dockerfile\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+FROM openjdk:17-jdk-slim\
+COPY target/eureka-server.jar app.jar\
+ENTRYPOINT ["java", "-jar", "/app.jar"]\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 application.yml
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+server:\
+  port: 8761\
+eureka:\
+  client:\
+    register-with-eureka: false\
+    fetch-registry: false\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f5\fs36 \cf0 \uc0\u55357 \u56615 
+\f1\b  2. Config Server\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 \strokec2 Directory:
+\f0\b0 \strokec2  
+\f3\fs26 config-server/
+\f0\fs24 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b\fs26 \cf0 \strokec2 application.yml
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+server:\
+  port: 8888\
+spring:\
+  cloud:\
+    config:\
+      server:\
+        git:\
+          uri: https://github.com/your-username/config-repo\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 Dockerfile
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 dockerfile\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+FROM openjdk:17-jdk-slim\
+COPY target/config-server.jar app.jar\
+ENTRYPOINT ["java", "-jar", "/app.jar"]\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f5\fs36 \cf0 \uc0\u55357 \u56615 
+\f1\b  3. Product Service\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 \strokec2 Directory:
+\f0\b0 \strokec2  
+\f3\fs26 product-service/
+\f0\fs24 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b\fs26 \cf0 \strokec2 bootstrap.yml
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+spring:\
+  application:\
+    name: product-service\
+  cloud:\
+    config:\
+      uri: http://config-server:8888\
+eureka:\
+  client:\
+    service-url:\
+      defaultZone: http://eureka-server:8761/eureka\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f1\b\fs24 \cf0 Sample Controller
+\f0\b0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 java\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+@RestController\
+@RequestMapping("/products")\
+public class ProductController \{\
+    @GetMapping\
+    public List<String> getProducts() \{\
+        return List.of("Apple", "Banana", "Orange");\
+    \}\
+\}\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 Dockerfile
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 dockerfile\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+FROM openjdk:17-jdk-slim\
+COPY target/product-service.jar app.jar\
+ENTRYPOINT ["java", "-jar", "/app.jar"]\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f5\fs36 \cf0 \uc0\u55357 \u56615 
+\f1\b  4. API Gateway\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 \strokec2 Directory:
+\f0\b0 \strokec2  
+\f3\fs26 api-gateway/
+\f0\fs24 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b\fs26 \cf0 \strokec2 application.yml
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+server:\
+  port: 8080\
+spring:\
+  cloud:\
+    gateway:\
+      routes:\
+        - id: product-service\
+          uri: lb://product-service\
+          predicates:\
+            - Path=/products/**\
+eureka:\
+  client:\
+    service-url:\
+      defaultZone: http://eureka-server:8761/eureka\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f2\b \cf0 Dockerfile
+\f0\b0\fs24 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 dockerfile\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+FROM openjdk:17-jdk-slim\
+COPY target/api-gateway.jar app.jar\
+ENTRYPOINT ["java", "-jar", "/app.jar"]\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa298\partightenfactor0
+
+\f5\fs36 \cf0 \uc0\u55357 \u56371 
+\f1\b  5. Docker Compose\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 \strokec2 File:
+\f0\b0 \strokec2  
+\f3\fs26 docker-compose.yml
+\f0\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f3\fs26 \cf0 \strokec2 yaml\
+\pard\pardeftab720\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 CopyEdit
+\f3\fs26 \cf0 \cb1 \strokec2 \
+version: '3.8'\
+\
+services:\
+  eureka-server:\
+    build: ./eureka-server\
+    ports:\
+      - "8761:8761"\
+\
+  config-server:\
+    build: ./config-server\
+    ports:\
+      - "8888:8888"\
+    depends_on:\
+      - eureka-server\
+\
+  product-service:\
+    build: ./product-service\
+    ports:\
+      - "8081:8081"\
+    depends_on:\
+      - eureka-server\
+      - config-server\
+\
+  api-gateway:\
+    build: ./api-gateway\
+    ports:\
+      - "8080:8080"\
+    depends_on:\
+      - eureka-server\
+      - product-service\
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Would you like me to zip this project structure for download? Or maybe generate individual build/run commands for each service?\
+\pard\pardeftab720\qc\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 4o\cb1 \
+\pard\pardeftab720\sa332\partightenfactor0
+
+\f1\b\fs20 \cf0 \strokec2 You said:\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b0\fs24 \cf0 why spring cloud if we have k8s for service discovery and config map for configuration\
+\
+\pard\pardeftab720\sa419\partightenfactor0
+
+\f1\b\fs18 \cf0 ChatGPT said:\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b0\fs24 \cf0 That\'92s a great question\'97and one a lot of people ask when transitioning from Spring Cloud to Kubernetes-based environments.\
+Let\'92s break it down real quick:\
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u9989 
+\f1\b  Why use Spring Cloud?\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b0\fs24 \cf0 Spring Cloud shines when:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls3\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You're 
+\f1\b not yet on Kubernetes
+\f0\b0  or still in transition.\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You want 
+\f1\b out-of-the-box integrations
+\f0\b0  with the Spring ecosystem.\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You're running on 
+\f1\b bare metal, VMs, Docker Compose
+\f0\b0 , or 
+\f1\b simple cloud setups
+\f0\b0  without a full Kubernetes cluster.\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You need to 
+\f1\b quickly bootstrap microservices
+\f0\b0  with:\
+\pard\tx940\tx1440\pardeftab720\li1440\fi-1440\sa240\partightenfactor0
+\ls3\ilvl1\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	
+\f6 \uc0\u9702 
+\f0 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Centralized config (
+\f3\fs26 Config Server
+\f0\fs24 )\
+\ls3\ilvl1\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	
+\f6 \uc0\u9702 
+\f0 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Service discovery (
+\f3\fs26 Eureka
+\f0\fs24 )\
+\ls3\ilvl1\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	
+\f6 \uc0\u9702 
+\f0 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Circuit breakers (
+\f3\fs26 Resilience4J
+\f0\fs24 )\
+\ls3\ilvl1\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	
+\f6 \uc0\u9702 
+\f0 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Routing/Gateway (
+\f3\fs26 Spring Cloud Gateway
+\f0\fs24 )\
+\ls3\ilvl1\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	
+\f6 \uc0\u9702 
+\f0 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Tracing (
+\f3\fs26 Sleuth + Zipkin
+\f0\fs24 )\
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u9989 
+\f1\b  Why use Kubernetes features (e.g., ConfigMaps, DNS-based discovery)?\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b0\fs24 \cf0 Kubernetes offers 
+\f1\b \strokec2 native solutions
+\f0\b0 \strokec2  for the same concerns:\
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1966\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4959\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f1\b \cf0 \strokec2 Concern\cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+\cf0 Spring Cloud\cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+\cf0 Kubernetes Alternative\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1966\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4959\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\b0 \cf0 Service Discovery\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Eureka\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 DNS-based discovery (ClusterIP)\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1966\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4959\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Config Management\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Spring Cloud Config Server\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 ConfigMaps / Secrets\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1966\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4959\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Load Balancing\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Ribbon (deprecated) / Gateway\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Kube-proxy / Ingress\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1966\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4959\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Circuit Breakers\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Resilience4J\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Istio/Linkerd (service mesh)\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1966\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4959\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Tracing\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Sleuth + Zipkin\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 OpenTelemetry + Jaeger/Zipkin\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1966\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4959\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 API Gateway\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Spring Cloud Gateway\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Ingress / API Gateway (e.g., NGINX, Ambassador)\cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u55358 \u56596 
+\f1\b  So which one should you use?\
+\pard\pardeftab720\sa319\partightenfactor0
+
+\fs24 \cf0 \strokec2 Use Spring Cloud if:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls4\ilvl0
+\f0\b0 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You are not yet fully on Kubernetes\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Your team is already deep into the Spring ecosystem\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You want fine-grained control at the code level\
+\pard\pardeftab720\sa319\partightenfactor0
+
+\f1\b \cf0 \strokec2 Use Kubernetes-native tools if:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls5\ilvl0
+\f0\b0 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You're already using K8s or plan to go full cloud-native\
+\ls5\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You want infrastructure-level control and scalability\
+\ls5\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 You're adopting service mesh (Istio/Linkerd) for observability and routing\
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u55357 \u56960 
+\f1\b  Hybrid Approach\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b0\fs24 \cf0 Some teams use 
+\f1\b \strokec2 Spring Cloud for development/local environments
+\f0\b0 \strokec2  and 
+\f1\b \strokec2 K8s-native tools in production
+\f0\b0 \strokec2 . Spring Cloud Kubernetes exists to bridge this too\'97it lets you use Kubernetes config maps, service discovery, etc., 
+\f1\b \strokec2 from within Spring Boot apps
+\f0\b0 \strokec2 , eliminating the need for Eureka or Config Server.\
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Would you like a demo of using 
+\f1\b \strokec2 Spring Boot on Kubernetes
+\f0\b0 \strokec2  with ConfigMaps and native service discovery instead of Eureka and Config Server?\
+\pard\pardeftab720\qc\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 4o\cb1 \
+\pard\pardeftab720\sa332\partightenfactor0
+
+\f1\b\fs20 \cf0 \strokec2 You said:\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b0\fs24 \cf0 is spring vlous usefull if we are on k8s\
+\
+\pard\pardeftab720\sa419\partightenfactor0
+
+\f1\b\fs18 \cf0 ChatGPT said:\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f0\b0\fs24 \cf0 In short: 
+\f1\b \strokec2 Spring Cloud becomes less essential when you're fully on Kubernetes
+\f0\b0 \strokec2 , but it can still be 
+\f1\b \strokec2 useful
+\f0\b0 \strokec2  depending on your needs, preferences, and transition path.\
+Let\'92s break it down clearly:\
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u55357 \u57313 
+\f1\b  When Spring Cloud is less useful on Kubernetes:\
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1819\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth1946\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf0 \strokec2 Feature\cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+\cf0 Spring Cloud\cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+\cf0 Kubernetes-native\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1819\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth1946\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Service Discovery
+\f0\b0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Eureka\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 DNS-based\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1819\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth1946\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f1\b \cf0 Configuration
+\f0\b0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Config Server\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 ConfigMaps/Secrets\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1819\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth1946\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f1\b \cf0 Load Balancing
+\f0\b0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Ribbon (deprecated) / Gateway\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 kube-proxy\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1819\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth1946\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f1\b \cf0 API Gateway
+\f0\b0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Spring Cloud Gateway\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Ingress/NGINX\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1819\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth1946\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f1\b \cf0 Tracing
+\f0\b0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Sleuth + Zipkin\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 OpenTelemetry\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1819\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth3005\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth1946\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f1\b \cf0 Resilience
+\f0\b0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Resilience4j\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Istio/Linkerd\cell \lastrow\row
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 So if you\'92re already deep into 
+\f1\b \strokec2 Kubernetes + service mesh
+\f0\b0 \strokec2 , Spring Cloud becomes redundant.\
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u55357 \u57314 
+\f1\b  When Spring Cloud is still useful on Kubernetes:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls6\ilvl0
+\fs24 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Familiarity
+\f0\b0 : Your team is already productive with Spring Cloud tools (Eureka, Config Server, etc.).\
+\ls6\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Consistent Dev & Prod
+\f0\b0 : Using the same setup for local dev and production (even inside K8s).\
+\ls6\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Spring Cloud Kubernetes
+\f0\b0 : Lets you use 
+\f1\b Kubernetes-native services/configs
+\f0\b0  
+\f7\i via Spring idioms
+\f0\i0  (e.g., you use 
+\f3\fs26 @ConfigurationProperties
+\f0\fs24 , but values come from ConfigMaps).\
+\ls6\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Advanced Gateway Features
+\f0\b0 : Spring Cloud Gateway has richer routing/filtering options than standard Ingress in some cases.\
+\ls6\ilvl0
+\f1\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	5	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Smoother migration path
+\f0\b0 : Teams migrating to K8s can continue to use Spring Cloud initially, then gradually adopt K8s-native alternatives.\
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u9989 
+\f1\b  Best of Both Worlds\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs24 \cf0 \strokec2 Spring Cloud Kubernetes
+\f0\b0 \strokec2  is the hybrid solution:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa240\partightenfactor0
+\ls7\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Replaces Eureka with Kubernetes service discovery\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Replaces Config Server with ConfigMaps\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Still uses Spring idioms and annotations\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\f5 \cf0 \strokec2 \uc0\u55357 \u56599 
+\f0  {\field{\*\fldinst{HYPERLINK "https://docs.spring.io/spring-cloud-kubernetes/reference/current/"}}{\fldrslt \cf6 \ul \ulc6 \strokec6 Spring Cloud Kubernetes documentation}}\
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa280\partightenfactor0
+
+\f5\fs28 \cf0 \uc0\u55357 \u56391 
+\f1\b  Summary\
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3113\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth4415\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf0 \strokec2 Question\cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+\cf0 Answer\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3113\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth4415\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\b0 \cf0 Is Spring Cloud needed on K8s?\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Not really, most features exist natively\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3113\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth4415\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Can I still use it?\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Yes, especially with Spring Cloud Kubernetes\cell \row
+
+\itap1\trowd \taflags0 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3113\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth4415\clftsWidth3 \clmart10 \clmarl10 \clmarb10 \clmarr10 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt20 \clpadl20 \clpadb20 \clpadr20 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Should I use it?\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 Depends on your team, goals, and stack\cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 Want a working example of 
+\f1\b \strokec2 Spring Boot app with Kubernetes-native config and discovery
+\f0\b0 \strokec2  (no Eureka, no Config Server)?\
+\pard\pardeftab720\qc\partightenfactor0
+
+\f4\fs22 \cf3 \cb4 \strokec3 4o\cb1 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \strokec2 \
+\
+\
+\
+\
+\
+\
+}

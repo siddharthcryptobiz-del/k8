@@ -1,0 +1,33 @@
+package com.study.k8.practise.dsa.colllection.impl;
+
+import java.util.Stack;
+
+public class ValidParentheses {
+    public static boolean isValid(String s) {
+        Stack<Character> stack = new Stack<>();
+        for (char c : s.toCharArray()) {
+            // Push opening brackets onto the stack
+            if (c == '(' || c == '{' || c == '[') {
+                stack.push(c);
+            }
+            // Check for matching closing brackets
+            else if (c == ')' && !stack.isEmpty() && stack.peek() == '(') {
+                stack.pop();
+            } else if (c == '}' && !stack.isEmpty() && stack.peek() == '{') {
+                stack.pop();
+            } else if (c == ']' && !stack.isEmpty() && stack.peek() == '[') {
+                stack.pop();
+            } else {
+                // Mismatched or unbalanced bracket
+                return false;
+            }
+        }
+        // If stack is empty, all brackets were matched
+        return stack.isEmpty();
+    }
+
+    public static void main(String[] args) {
+        String input = "({[]})";
+        System.out.println("Is the input valid? " + isValid(input));
+    }
+}
